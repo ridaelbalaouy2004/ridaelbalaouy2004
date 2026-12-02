@@ -42,10 +42,8 @@
 ## 📊 GitHub Stats
 
 <div align="center">
-
-![Stats](https://github-readme-stats.vercel.app/api?username=ridaelbalaouy2004&show_icons=true&hide_border=true&theme=tokyonight)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ridaelbalaouy2004&layout=compact&hide_border=true&theme=tokyonight)
-
+  <img src="./profile-summary-card-output/github_dark/3-stats.svg" width="49%" alt="Stats" />
+  <img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" width="49%" alt="Top languages" />
 </div>
 
 ## 📫 Let's connect
